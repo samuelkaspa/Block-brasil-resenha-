@@ -1,0 +1,8 @@
+{
+  "name": "block-brasil",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "dependencies": { "@capacitor/android": "^6.1.0", "@capacitor/cli": "^6.1.0", "@capacitor/core": "^6.1.0" },
+  "devDependencies": { "wrangler": "^3.100.0" }
+}

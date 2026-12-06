@@ -1,0 +1,8 @@
+{
+  "name": "block-brasil",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./www", "binding": "ASSETS" },
+  "durable_objects": { "bindings": [{ "name": "RANK", "class_name": "Rank" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Rank"] }]
+}
